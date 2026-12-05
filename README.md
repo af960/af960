@@ -1,16 +1,25 @@
-## Hi there 👋
+### Артем Федоров
 
-<!--
-**af960/af960** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Analyst, фокусируюсь на **цифровом аудите** и поиске аномалий в финансовых данных. Люблю превращать хаотичные выгрузки в прозрачные и проверяемые истории.
 
-Here are some ideas to get you started:
+**Открыт к предложениям** в сфере Data Analytics / цифрового аудита.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📌 Ключевой проект
+
+| Проект | Какую задачу решает | Стек |
+| :--- | :--- | :--- |
+| **[audit-scanner](https://github.com/af960/audit-scanner)** | Автоматизирует первичный аудит транзакций: ищет дубли, признаки сфабрикованных сумм (закон Бенфорда), дробление платежей и другие аномалии. Демонстрирует подход Data-driven audit. | `Python` `PySide6` `Pandas` `SQL` |
+
+---
+
+### 🛠️ Стек
+
+`Python` · `Pandas` · `SQL (SQLite)` · `PySide6` · `Git`
+
+---
+
+### 📫 Связаться
+
+[Telegram](https://t.me/af960) · [Email](mailto:artemfedorov960@yandex.ru)
